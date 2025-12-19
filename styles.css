@@ -26,9 +26,7 @@
     flex-wrap: wrap;
     align-content: center;
     justify-content: center;
-}
-.content h1 {
-    flex-shrink: 0;
+    flex-direction: column;
 }
 
 .content button {
@@ -37,7 +35,7 @@
 }
 
 .content {
-    margin: 2rem 0rem;
+    margin: 2rem 0;
     width: 85vmin;
     display: flex;
     justify-content: space-between;

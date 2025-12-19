@@ -1,0 +1,47 @@
+* {
+    margin: 0;
+    box-sizing: content-box;
+}
+
+.draw-grid {
+    display: flex;
+    flex-wrap: wrap;
+    width: 85vmin;
+    height: 85vmin;
+    border: solid red 0.1rem;
+}
+
+.grid-elem {
+    background-color: white;
+    flex-basis: calc(100% / 16);
+    height: calc(100% / 16);
+}
+
+.marked {
+    background-color: blue;
+}
+
+.grid-container {
+    display: flex;
+    flex-wrap: wrap;
+    align-content: center;
+    justify-content: center;
+}
+.content h1 {
+    flex-shrink: 0;
+}
+
+.content button {
+    height: min-content;
+    flex-shrink: 0;
+}
+
+.content {
+    margin: 2rem 0rem;
+    width: 85vmin;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem;
+}
